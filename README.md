@@ -1,10 +1,10 @@
-# CrossTechExperience Project: LEROY MERLIN VR-XR Training
+# CrossTechExperience Project: ADEO VR-XR Training
 
-The LEROY MERLIN VR-XR Training project is part of the CrossTechXperience (CTX) project, a cross-border initiative that aims to create a dynamic ecosystem around immersive, interactive and gaming technologies in the regions of northern France, Wallonia and West Flanders.
+The ADEO VR-XR Training project is part of the CrossTechXperience (CTX) project, a cross-border initiative that aims to create a dynamic ecosystem around immersive, interactive and gaming technologies in the regions of northern France, Wallonia and West Flanders.
 
 ## 🎯 Overview
 
-Leroy Merlin, a French-headquartered home improvement and gardening retailer, faces challenges in training sales staff due to the constant introduction of new products. This project provides an AI-powered Virtual Reality (VR) solution using Meta Quest 3 headsets to create immersive learning experiences for sales staff.
+ADEO, a French-headquartered home improvement and gardening equipment manufacturer, faces challenges in training sales staff due to the constant introduction of new products. This project provides an AI-powered Virtual Reality (VR) solution using Meta Quest 3 headsets to create immersive learning experiences for sales staff.
 
 ### Key Features
 
