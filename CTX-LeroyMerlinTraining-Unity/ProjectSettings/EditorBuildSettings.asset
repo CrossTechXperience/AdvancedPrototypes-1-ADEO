@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/WebCam.unity
+    guid: 72f0d1a1f87a22147b64bab64d72c4cd
+  - enabled: 0
+    path: Assets/Scenes/ObjectDetectionScene.unity
+    guid: d1c73b3a787edfd45aeacedb4c56aca4
+  - enabled: 1
+    path: Assets/CTX/MetaQuestCameraAccess/PassthroughCameraApiSamples/StartScene/StartScene.unity
+    guid: 69e1b31c45bac42f88f75017ee404de1
+  - enabled: 1
+    path: Assets/CTX/ObjectDetection/Scenes/Passthrough/MultiObjectDetection.unity
+    guid: 20c230cce46443841b5727b1d6100bfc
+  - enabled: 1
+    path: Assets/CTX/ObjectDetection/Scenes/Training/Screwdriver_Metabo.unity
+    guid: 2209b090361217d42a7b9a02416716f6
+  - enabled: 1
+    path: Assets/CTX/BothCameraAccess/Scenes/Passthrough/BothCameraAccessViewer.unity
+    guid: e03e878646a619e4da683a810905f0b3
+  - enabled: 1
+    path: Assets/CTX/ObjectDetection/Scenes/Training/Heat_Gun_Makita.unity
+    guid: da4058ab87bb19c4f8986a90cdbea2fe
+  - enabled: 1
+    path: Assets/CTX/ObjectDetection/Scenes/Training/Heat_Gun_Bosch.unity
+    guid: 7c4b5139cb2f2d348865a5fc6e521475
+  - enabled: 1
+    path: Assets/CTX/PoseEstimation/Scenes/Passthrough/PoseEstimation.unity
+    guid: 36dbf231b9c560a43baaa6eb388d5092
+  m_configObjects:
+    Unity.XR.Oculus.Settings: {fileID: 11400000, guid: 33e1ef21c833047458b97f4dc9b0489a, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 97751cf5af4f68b4a8fdcea4dd9937d8, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: fedfa5ba35932a14fa16c04c9e22ffd0, type: 2}
+  m_UseUCBPForAssetBundles: 0

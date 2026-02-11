@@ -1,0 +1,9 @@
+names:
+- Heat_Gun_Makita
+- Heat_Gun_Bosch
+- Screwdriver_Metabo
+nc: 3
+path: .
+test: training_data/test
+train: training_data/train
+val: training_data/val

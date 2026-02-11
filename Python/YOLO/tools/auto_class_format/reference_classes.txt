@@ -1,0 +1,3 @@
+heat_gun_makita
+heat_gun_bosch
+screwdriver_metabo
