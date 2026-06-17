@@ -1,10 +1,10 @@
-# CrossTechExperience Project: ADEO VR-XR Training
+# CrossTechExperience Project: VR-XR Training for salesperson
 
-The ADEO VR-XR Training project is part of the CrossTechXperience (CTX) project, a cross-border initiative that aims to create a dynamic ecosystem around immersive, interactive and gaming technologies in the regions of northern France, Wallonia and West Flanders.
+The VR-XR Training project for salesperson is part of the CrossTechXperience (CTX) project, a cross-border initiative that aims to create a dynamic ecosystem around immersive, interactive and gaming technologies in the regions of northern France, Wallonia and West Flanders.
 
 ## 🎯 Overview
 
-ADEO, a French-headquartered home improvement and gardening equipment manufacturer, faces challenges in training sales staff due to the constant introduction of new products. This project provides an AI-powered Virtual Reality (VR) solution using Meta Quest 3 headsets to create immersive learning experiences for sales staff.
+Stores that sale hardware, home and gardening equipment face challenges in training sales staff due to the constant introduction of new products. This project provides an AI-powered Virtual Reality (VR) solution using Meta Quest 3 headsets to create immersive learning experiences for sales staff.
 
 ### Key Features
 
@@ -21,7 +21,7 @@ ADEO, a French-headquartered home improvement and gardening equipment manufactur
 
 ```
 CTX-JG/
-├── CTX-LeroyMerlinTraining-Unity/    # Unity VR Application
+├── CTX-SalespersonTraining-Unity/    # Unity VR Application
 │   ├── Assets/CTX/                   # Main CTX assets
 │   │   ├── ObjectDetection/          # Object detection VR scenes
 │   │   ├── MetaQuestCameraAccess/         # Camera access functionality
